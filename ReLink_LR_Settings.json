@@ -1,0 +1,65 @@
+{
+  "family": "ReLink",
+  "model": "LR",
+  "seeds": [
+    1
+  ],
+  "k_values": [
+    5,
+    10,
+    15
+  ],
+  "params": {
+    "solver": "lbfgs",
+    "max_iter": 5000
+  },
+  "jm1_sample": null,
+  "features": [
+    "AvgCyclomatic",
+    "AvgCyclomaticModified",
+    "AvgCyclomaticStrict",
+    "AvgEssential",
+    "AvgLine",
+    "AvgLineBlank",
+    "AvgLineCode",
+    "AvgLineComment",
+    "CountLine",
+    "CountLineBlank",
+    "CountLineCode",
+    "CountLineCodeDecl",
+    "CountLineCodeExe",
+    "CountLineComment",
+    "CountSemicolon",
+    "CountStmt",
+    "CountStmtDecl",
+    "CountStmtExe",
+    "MaxCyclomatic",
+    "MaxCyclomaticModified",
+    "MaxCyclomaticStrict",
+    "RatioCommentToCode",
+    "SumCyclomatic",
+    "SumCyclomaticModified",
+    "SumCyclomaticStrict",
+    "SumEssential"
+  ],
+  "class_counts": {
+    "Apache": {
+      "rows": 194,
+      "defective": 98
+    },
+    "Safe": {
+      "rows": 56,
+      "defective": 22
+    },
+    "ZXing": {
+      "rows": 399,
+      "defective": 118
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "sklearn": "1.6.1"
+  }
+}

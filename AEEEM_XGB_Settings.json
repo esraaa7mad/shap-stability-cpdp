@@ -1,0 +1,96 @@
+{
+  "family": "AEEEM",
+  "model": "XGB",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "k_values": [
+    5,
+    10,
+    15
+  ],
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "eval_metric": "logloss"
+  },
+  "jm1_sample": null,
+  "features": [
+    "ageWithRespectTo:",
+    "avgCodeChurnUntil:",
+    "avgLinesAddedUntil:",
+    "avgLinesRemovedUntil:",
+    "codeChurnUntil:",
+    "linesAddedUntil:",
+    "linesRemovedUntil:",
+    "maxCodeChurnUntil:",
+    "maxLinesAddedUntil:",
+    "maxLinesRemovedUntil:",
+    "numberOfAuthorsUntil:",
+    "numberOfFixesUntil:",
+    "numberOfRefactoringsUntil:",
+    "numberOfVersionsUntil:",
+    "weightedAgeWithRespectTo:"
+  ],
+  "class_counts": {
+    "EQ": {
+      "rows": 324,
+      "defective": 129
+    },
+    "JDT": {
+      "rows": 997,
+      "defective": 206
+    },
+    "LC": {
+      "rows": 691,
+      "defective": 64
+    },
+    "ML": {
+      "rows": 1862,
+      "defective": 245
+    },
+    "PDE": {
+      "rows": 1497,
+      "defective": 209
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "sklearn": "1.6.1"
+  }
+}
