@@ -1,0 +1,62 @@
+{
+  "family": "AEEEM",
+  "model": "LR",
+  "seeds": [
+    1
+  ],
+  "k_values": [
+    5,
+    10,
+    15
+  ],
+  "params": {
+    "solver": "lbfgs",
+    "max_iter": 5000
+  },
+  "jm1_sample": null,
+  "features": [
+    "ageWithRespectTo:",
+    "avgCodeChurnUntil:",
+    "avgLinesAddedUntil:",
+    "avgLinesRemovedUntil:",
+    "codeChurnUntil:",
+    "linesAddedUntil:",
+    "linesRemovedUntil:",
+    "maxCodeChurnUntil:",
+    "maxLinesAddedUntil:",
+    "maxLinesRemovedUntil:",
+    "numberOfAuthorsUntil:",
+    "numberOfFixesUntil:",
+    "numberOfRefactoringsUntil:",
+    "numberOfVersionsUntil:",
+    "weightedAgeWithRespectTo:"
+  ],
+  "class_counts": {
+    "EQ": {
+      "rows": 324,
+      "defective": 129
+    },
+    "JDT": {
+      "rows": 997,
+      "defective": 206
+    },
+    "LC": {
+      "rows": 691,
+      "defective": 64
+    },
+    "ML": {
+      "rows": 1862,
+      "defective": 245
+    },
+    "PDE": {
+      "rows": 1497,
+      "defective": 209
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "sklearn": "1.6.1"
+  }
+}

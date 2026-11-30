@@ -1,0 +1,68 @@
+{
+  "family": "NASA",
+  "model": "LR",
+  "seeds": [
+    1
+  ],
+  "k_values": [
+    5,
+    10,
+    15
+  ],
+  "params": {
+    "solver": "lbfgs",
+    "max_iter": 5000
+  },
+  "jm1_sample": "2000 rows, random_state=42",
+  "features": [
+    "b",
+    "branchcount",
+    "d",
+    "e",
+    "ev(g)",
+    "i",
+    "iv(g)",
+    "l",
+    "loblank",
+    "loc",
+    "loccodeandcomment",
+    "locode",
+    "locomment",
+    "n",
+    "t",
+    "total_op",
+    "total_opnd",
+    "uniq_op",
+    "uniq_opnd",
+    "v",
+    "v(g)"
+  ],
+  "class_counts": {
+    "CM1": {
+      "rows": 498,
+      "defective": 49
+    },
+    "KC1": {
+      "rows": 2109,
+      "defective": 326
+    },
+    "KC2": {
+      "rows": 522,
+      "defective": 107
+    },
+    "PC1": {
+      "rows": 1109,
+      "defective": 77
+    },
+    "JM1": {
+      "rows": 2000,
+      "defective": 336
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "shap": "0.54.1",
+    "xgboost": "3.4.1",
+    "sklearn": "1.6.1"
+  }
+}
