@@ -1,0 +1,12 @@
+# Versions used to run the experiments (Google Colab, Python 3.13)
+shap==0.54.1
+xgboost==3.4.1
+scikit-learn==1.6.1
+# Analysis scripts
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+openpyxl
+joblib
